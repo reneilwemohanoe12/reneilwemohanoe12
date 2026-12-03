@@ -4,27 +4,27 @@ I am a final-year Bachelor of Social Sciences student majoring in Politics and H
 
 I am developing practical research and analytical skills by working with real-world data, examining international developments and producing structured intelligence reports.
 
-Areas of Interest
+AREAS OF INTEREST
 
-Geopolitical and strategic risk analysis
+Geopolitical and Strategic Risk Analysis
 
-International relations and foreign policy
+International Relations and Foreign Policy
 
-African political and economic affairs
+African Political and Economic Affairs
 
-Critical minerals and global supply chains
+Critical Minerals and Global Supply Chains
 
-International trade and economic security
+International Trade and Economic Security
 
-OSINT and intelligence research
+Open-Source Intelligence (OSINT)
 
-Featured Project
+FEATURED PROJECT
 
 South Africa's Unwrought Platinum Exports: Geopolitical Risk Intelligence (2018–2024)
 
 An independent research project examining South Africa's unwrought platinum export markets, destination concentration and geopolitical vulnerabilities.
 
-The project includes:
+Project Components
 
 UN Comtrade international trade data analysis
 
@@ -38,11 +38,11 @@ Geopolitical risk assessment
 
 Strategic recommendations
 
-View the project repository
+View the project: South Africa Platinum Intelligence Repository
 
-Tools and Skills
+TOOLS AND TECHNICAL SKILLS
 
-Microsoft Excel: Trade data analysis, formulas, market-share calculations and charts
+Microsoft Excel: Data analysis, formulas, market-share calculations and charts
 
 UN Comtrade: International trade data research
 
@@ -50,22 +50,32 @@ GitHub: Research documentation and portfolio development
 
 Research: Academic research, source evaluation and analytical writing
 
-Current Development Goals
+CURRENT LEARNING GOALS
 
-I am continuing to develop my capabilities in:
+I am working towards developing stronger capabilities in:
 
-Open-source intelligence (OSINT)
+Open-Source Intelligence (OSINT)
 
-Data analysis and visualisation
+Data Analysis and Visualisation
 
-Geopolitical risk monitoring
+Geopolitical Risk Monitoring
 
-Intelligence reporting
+Intelligence Reporting
 
-Strategic analysis
+Strategic Analysis
 
-Professional Objective
+CAREER INTERESTS
 
-My goal is to build a career at the intersection of international relations, geopolitical intelligence, political risk and strategic research, with a particular interest in Africa and the Global South.
+My professional goal is to build a career at the intersection of:
 
-This portfolio documents my learning, independent research and development as an emerging analyst.
+Geopolitical Intelligence
+
+Political Risk Analysis
+
+International Relations
+
+Strategic Research
+
+African and Global South Affairs
+
+This portfolio documents my independent research, practical learning and development as an emerging analyst.
