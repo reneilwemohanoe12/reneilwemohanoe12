@@ -1,10 +1,10 @@
-Hello, I'm an Emerging Geopolitical and Intelligence Researcher
+# Hello, I'm an Emerging Geopolitical and Intelligence Researcher
 
 I am a final-year Bachelor of Social Sciences student majoring in Politics and History at North-West University and BA Honours student specialising in International Relations at the university of Pretoria, with a growing interest in geopolitical risk, international relations, strategic intelligence and African affairs.
 
 I am developing practical research and analytical skills by working with real-world data, examining international developments and producing structured intelligence reports.
 
-AREAS OF INTEREST
+# AREAS OF INTEREST
 
 Geopolitical and Strategic Risk Analysis
 
@@ -18,7 +18,7 @@ International Trade and Economic Security
 
 Open-Source Intelligence (OSINT)
 
-FEATURED PROJECT
+# FEATURED PROJECT
 
 South Africa's Unwrought Platinum Exports: Geopolitical Risk Intelligence (2018–2024)
 
@@ -40,7 +40,7 @@ Strategic recommendations
 
 View the project: South Africa Platinum Intelligence Repository
 
-TOOLS AND TECHNICAL SKILLS
+# TOOLS AND TECHNICAL SKILLS
 
 Microsoft Excel: Data analysis, formulas, market-share calculations and charts
 
@@ -50,7 +50,7 @@ GitHub: Research documentation and portfolio development
 
 Research: Academic research, source evaluation and analytical writing
 
-CURRENT LEARNING GOALS
+# CURRENT LEARNING GOALS
 
 I am working towards developing stronger capabilities in:
 
@@ -64,7 +64,7 @@ Intelligence Reporting
 
 Strategic Analysis
 
-CAREER INTERESTS
+# CAREER INTERESTS
 
 My professional goal is to build a career at the intersection of:
 
@@ -78,4 +78,4 @@ Strategic Research
 
 African and Global South Affairs
 
-This portfolio documents my independent research, practical learning and development as an emerging analyst.
+### This portfolio documents my independent research, practical learning and development as an emerging analyst.
