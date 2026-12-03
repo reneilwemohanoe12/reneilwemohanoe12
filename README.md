@@ -1,6 +1,6 @@
 Hello, I'm an Emerging Geopolitical and Intelligence Researcher
 
-I am a final-year Bachelor of Social Sciences student majoring in Politics and History at North-West University, with a growing interest in geopolitical risk, international relations, strategic intelligence and African affairs.
+I am a final-year Bachelor of Social Sciences student majoring in Politics and History at North-West University and BA Honours student specialising in International Relations at the university of Pretoria, with a growing interest in geopolitical risk, international relations, strategic intelligence and African affairs.
 
 I am developing practical research and analytical skills by working with real-world data, examining international developments and producing structured intelligence reports.
 
