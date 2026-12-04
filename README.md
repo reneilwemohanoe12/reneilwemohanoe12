@@ -1,81 +1,96 @@
-# Hello, I'm an Emerging Geopolitical and Intelligence Researcher
+# Welcome to My Intelligence Research Portfolio
 
-I am a final-year Bachelor of Social Sciences student majoring in Politics and History at North-West University and BA Honours student specialising in International Relations at the university of Pretoria, with a growing interest in geopolitical risk, international relations, strategic intelligence and African affairs.
+## About Me
 
-I am developing practical research and analytical skills by working with real-world data, examining international developments and producing structured intelligence reports.
+I am an emerging intelligence and geopolitical risk researcher with an academic background in Politics, History and International Relations.
 
-# AREAS OF INTEREST
+My academic background includes:
 
-Geopolitical and Strategic Risk Analysis
+- Bachelor of Social Sciences, majoring in Politics and History — North-West University (NWU).
+- Honours in International Relations — University of Pretoria (UP).
 
-International Relations and Foreign Policy
+My research interests include geopolitical intelligence, corporate intelligence, international security, political risk, political economy, critical minerals and strategic developments across Africa and the Global South.
 
-African Political and Economic Affairs
+I am developing practical analytical expertise through independent, evidence-based intelligence research, combining academic knowledge with open-source intelligence methods, quantitative analysis and strategic risk assessment.
 
-Critical Minerals and Global Supply Chains
+## Intelligence Research Portfolio
 
-International Trade and Economic Security
+### Project 01 | Geopolitical Risk Intelligence
 
-Open-Source Intelligence (OSINT)
+**South Africa's Unwrought Platinum Exports (2018–2024)**
 
-# FEATURED PROJECT
+An investigation into South Africa's platinum export markets, trade concentration and geopolitical vulnerabilities.
 
-South Africa's Unwrought Platinum Exports: Geopolitical Risk Intelligence (2018–2024)
+**Skills demonstrated:**
+- International trade data analysis
+- Herfindahl-Hirschman Index (HHI)
+- Market concentration analysis
+- Geopolitical risk assessment
+- Microsoft Excel
+- Quantitative research
 
-An independent research project examining South Africa's unwrought platinum export markets, destination concentration and geopolitical vulnerabilities.
+[View Project 01](https://github.com/reneilwemohanoe12/south-africa-platinum-intelligence)
 
-Project Components
+### Project 02 | OSINT Corporate Intelligence
 
-UN Comtrade international trade data analysis
+**Sibanye-Stillwater Corporate Intelligence Investigation**
 
-Export-market share calculations
+An open-source investigation examining corporate ownership, international operations, strategic risks and geopolitical exposure.
 
-Herfindahl-Hirschman Index (HHI) analysis
+**Skills demonstrated:**
+- Open-source intelligence (OSINT)
+- Corporate intelligence research
+- Ownership and shareholder analysis
+- Strategic risk assessment
+- Source verification
+- Intelligence monitoring
+- Professional intelligence reporting
 
-Destination-market comparisons
+[View Project 02](https://github.com/reneilwemohanoe12/sibanye-stillwater-osint-investigation)
 
-Geopolitical risk assessment
+## Core Research and Analytical Skills
 
-Strategic recommendations
+- Geopolitical risk analysis
+- Corporate intelligence
+- Open-source intelligence (OSINT)
+- Political risk research
+- International trade analysis
+- Source evaluation and verification
+- Qualitative and quantitative research
+- Strategic risk assessment
+- Intelligence report writing
 
-View the project: South Africa Platinum Intelligence Repository
+## Tools and Platforms
 
-# TOOLS AND TECHNICAL SKILLS
+- Microsoft Excel
+- Microsoft Word
+- GitHub
+- UN Comtrade
+- Public corporate and regulatory databases
+- Open-source research platforms
 
-Microsoft Excel: Data analysis, formulas, market-share calculations and charts
+## Areas of Research Interest
 
-UN Comtrade: International trade data research
+- Geopolitical Intelligence
+- Corporate Intelligence
+- Political Risk Analysis
+- Critical Minerals and Resource Security
+- International Relations
+- Economic Security
+- Strategic Research
+- African and Global South Affairs
 
-GitHub: Research documentation and portfolio development
+## Professional Development
 
-Research: Academic research, source evaluation and analytical writing
+I am interested in entry-level opportunities in intelligence analysis, geopolitical risk, corporate intelligence, political risk and strategic research.
 
-# CURRENT LEARNING GOALS
+This portfolio documents my ongoing professional development and commitment to evidence-based intelligence analysis.
 
-I am working towards developing stronger capabilities in:
+---
 
-Open-Source Intelligence (OSINT)
+*Independent research | Publicly available information | Evidence-based analysis*
 
-Data Analysis and Visualisation
 
-Geopolitical Risk Monitoring
 
-Intelligence Reporting
 
-Strategic Analysis
 
-# CAREER INTERESTS
-
-My professional goal is to build a career at the intersection of:
-
-Geopolitical Intelligence
-
-Political Risk Analysis
-
-International Relations
-
-Strategic Research
-
-African and Global South Affairs
-
-### This portfolio documents my independent research, practical learning and development as an emerging analyst.
