@@ -2,16 +2,21 @@
 
 ## About Me
 
-I am an emerging intelligence and geopolitical risk researcher with an academic background in Politics, History and International Relations.
+I am an emerging intelligence and geopolitical risk analyst with an interdisciplinary academic background in Politics, History and International Relations.
 
-My academic background includes:
+My academic training and independent research focus on understanding geopolitical developments, corporate vulnerabilities, international security, political risk and global economic affairs.
 
-- Bachelor of Social Sciences, majoring in Politics and History — North-West University (NWU).
-- Honours in International Relations — University of Pretoria (UP).
+I combine academic knowledge with practical open-source intelligence (OSINT) methods, quantitative data analysis, source verification and strategic risk assessment to produce evidence-based intelligence reports.
 
-My research interests include geopolitical intelligence, corporate intelligence, international security, political risk, political economy, critical minerals and strategic developments across Africa and the Global South.
+## Education
 
-I am developing practical analytical expertise through independent, evidence-based intelligence research, combining academic knowledge with open-source intelligence methods, quantitative analysis and strategic risk assessment.
+### University of Pretoria (UP)
+
+Honours in International Relations | 2026
+
+### North-West University (NWU)
+
+Bachelor of Social Sciences, majoring in Politics and History | 2026
 
 ## Intelligence Research Portfolio
 
@@ -19,15 +24,18 @@ I am developing practical analytical expertise through independent, evidence-bas
 
 **South Africa's Unwrought Platinum Exports (2018–2024)**
 
-An investigation into South Africa's platinum export markets, trade concentration and geopolitical vulnerabilities.
+An independent intelligence investigation examining South Africa's platinum export markets, international trade concentration, critical mineral dependencies and geopolitical vulnerabilities.
 
 **Skills demonstrated:**
+
 - International trade data analysis
-- Herfindahl-Hirschman Index (HHI)
+- Herfindahl-Hirschman Index (HHI) calculations
 - Market concentration analysis
+- Critical minerals research
 - Geopolitical risk assessment
-- Microsoft Excel
 - Quantitative research
+- Microsoft Excel
+- Intelligence report writing
 
 [View Project 01](https://github.com/reneilwemohanoe12/south-africa-platinum-intelligence)
 
@@ -35,30 +43,36 @@ An investigation into South Africa's platinum export markets, trade concentratio
 
 **Sibanye-Stillwater Corporate Intelligence Investigation**
 
-An open-source investigation examining corporate ownership, international operations, strategic risks and geopolitical exposure.
+An independent open-source intelligence investigation examining corporate ownership, institutional shareholders, international operations, geopolitical exposure, strategic vulnerabilities and business risks.
 
 **Skills demonstrated:**
+
 - Open-source intelligence (OSINT)
 - Corporate intelligence research
 - Ownership and shareholder analysis
+- International operations analysis
 - Strategic risk assessment
-- Source verification
-- Intelligence monitoring
+- Source evaluation and claim verification
+- Intelligence confidence assessment
+- Intelligence monitoring recommendations
 - Professional intelligence reporting
 
 [View Project 02](https://github.com/reneilwemohanoe12/sibanye-stillwater-osint-investigation)
 
 ## Core Research and Analytical Skills
 
-- Geopolitical risk analysis
+- Geopolitical intelligence analysis
 - Corporate intelligence
 - Open-source intelligence (OSINT)
-- Political risk research
+- Political risk analysis
+- International relations research
 - International trade analysis
-- Source evaluation and verification
-- Qualitative and quantitative research
 - Strategic risk assessment
-- Intelligence report writing
+- Qualitative and quantitative research
+- Source evaluation and verification
+- Critical thinking
+- Intelligence collection and analysis
+- Professional report writing
 
 ## Tools and Platforms
 
@@ -66,6 +80,7 @@ An open-source investigation examining corporate ownership, international operat
 - Microsoft Word
 - GitHub
 - UN Comtrade
+- SEC EDGAR
 - Public corporate and regulatory databases
 - Open-source research platforms
 
@@ -73,24 +88,50 @@ An open-source investigation examining corporate ownership, international operat
 
 - Geopolitical Intelligence
 - Corporate Intelligence
+- International Security
 - Political Risk Analysis
+- International Political Economy
 - Critical Minerals and Resource Security
-- International Relations
 - Economic Security
-- Strategic Research
+- International Relations
+- Strategic Intelligence
 - African and Global South Affairs
+
+## Career Interests
+
+I am interested in entry-level opportunities, graduate programmes and internships in the following areas:
+
+- Intelligence Analysis
+- Geopolitical Risk Analysis
+- Corporate Intelligence
+- Political Risk Analysis
+- OSINT Research
+- Strategic Research
+- International Affairs
+- Security and Risk Analysis
+- Political and Economic Research
 
 ## Professional Development
 
-I am interested in entry-level opportunities in intelligence analysis, geopolitical risk, corporate intelligence, political risk and strategic research.
+I am committed to continuously developing my intelligence research, analytical and technical capabilities through independent research projects and practical learning.
 
-This portfolio documents my ongoing professional development and commitment to evidence-based intelligence analysis.
+This portfolio demonstrates my ability to translate academic knowledge into structured intelligence products, evaluate publicly available information, identify strategic risks and communicate analytical findings.
+
+## Research Principles
+
+- Evidence-based analysis
+- Ethical intelligence collection
+- Source reliability and verification
+- Analytical objectivity
+- Transparency regarding research limitations
+- Responsible use of publicly available information
+
+## Disclaimer
+
+All projects published in this portfolio are independent research investigations conducted for educational and professional development purposes.
+
+The findings are based on publicly available information and do not represent the official positions of any organisation investigated.
 
 ---
 
-*Independent research | Publicly available information | Evidence-based analysis*
-
-
-
-
-
+*International Relations | Geopolitical Intelligence | Corporate Intelligence | OSINT | Strategic Risk Analysis*
